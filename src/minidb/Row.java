@@ -1,12 +1,10 @@
 package minidb;
 
-import com.fasterxml.jackson.annotation.JsonAutoDetect;
 import java.util.ArrayList;
 import java.util.List;
 
-
-@JsonAutoDetect(fieldVisibility = JsonAutoDetect.Visibility.ANY)
-public class Row {
+public class Row implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
 
     private List<Object> values;
 

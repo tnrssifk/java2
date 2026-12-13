@@ -5,11 +5,12 @@ import java.util.List;
 /**
  * Схема таблицы: хранит метаданные (имя, колонки, типы, первичный ключ).
  */
-public class TableSchema {
+public class TableSchema implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
     private String name;
     private List<String> columns;
     private List<DataType> types;
-    private int primaryKeyIndex; // Индекс колонки, которая является PK
+    private int primaryKeyIndex;
 
 
     public TableSchema() {}
